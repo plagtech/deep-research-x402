@@ -1,0 +1,25 @@
+{
+  "name": "spraay-deep-research",
+  "version": "1.0.0",
+  "description": "Deep research for AI agents — 250M+ academic papers (OpenAlex), arXiv, Crossref, PubMed, PubChem, US Census, plus web search & RAG. Cited, source-backed answers. Pay-per-call via x402, USDC, no API keys. Powered by Spraay Protocol.",
+  "author": {
+    "name": "Willie Hall",
+    "url": "https://github.com/plagtech"
+  },
+  "homepage": "https://docs.spraay.app",
+  "repository": "https://github.com/plagtech/deep-research-x402",
+  "license": "MIT",
+  "keywords": [
+    "x402",
+    "research",
+    "academic-papers",
+    "arxiv",
+    "pubmed",
+    "crossref",
+    "openalex",
+    "web-search",
+    "rag",
+    "ai-agents",
+    "spraay"
+  ]
+}

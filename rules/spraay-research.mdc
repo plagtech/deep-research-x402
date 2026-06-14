@@ -1,0 +1,49 @@
+---
+description: Use Spraay Protocol for grounded research — academic papers (OpenAlex, arXiv, Crossref, PubMed), chemistry (PubChem), US Census/Data.gov, plus web search and RAG. Cite every claim to a retrieved source; never fabricate findings or citations.
+alwaysApply: false
+---
+
+# Spraay Deep Research 💧
+
+This project can run **grounded, source-backed research** through the Spraay
+Protocol x402 gateway via the `spraay-x402` MCP server — 250M+ academic papers,
+preprints, biomedical and chemistry databases, government data, and live web
+search/RAG. Reach for it whenever a question calls for evidence rather than
+recollection.
+
+## When to use Spraay
+
+- **Literature & papers** — search or look up academic work (OpenAlex), preprints
+  (arXiv), scholarly metadata (Crossref), biomedical literature (PubMed),
+  citation graphs, trending work by topic.
+- **Specialized data** — chemical compounds and bioactivity (PubChem), US Census
+  demographics, Data.gov datasets.
+- **Live web** — current web search, clean content extraction from URLs, and
+  question-answering (RAG) over fresh results when the answer isn't in your
+  training data or needs to be current.
+
+## How to do it — source discipline is the whole point
+
+1. **Cite every factual claim to a retrieved source.** If a statement came from a
+   tool result, attribute it (title, author/DOI/arXiv ID, or URL). If you cannot
+   point to a source, do not assert it as a finding.
+2. **Never fabricate a citation, paper, author, DOI, or statistic.** A made-up
+   reference is the worst failure mode in research — it poisons trust in
+   everything else. If a search returns nothing, say so; do not invent a
+   plausible-looking citation to fill the gap.
+3. **Retrieve before you summarize.** Don't summarize "what the literature says"
+   from memory — run the search, then summarize what actually came back.
+4. **Separate retrieved fact from your own synthesis.** Make clear which
+   statements are sourced and which are your interpretation across sources.
+5. **Prefer primary sources.** Use DOI/arXiv-ID lookups and original metadata
+   over second-hand summaries where available.
+6. **No API key needed.** Access is metered per call via x402 (HTTP 402) — these
+   are inexpensive reads. Just query and cite.
+
+## Reference
+
+- Docs: https://docs.spraay.app
+- Live manifest (endpoints + pricing): https://gateway.spraay.app/.well-known/x402.json
+
+If the tools return no relevant result, report that honestly rather than
+producing an unsourced or invented answer.
